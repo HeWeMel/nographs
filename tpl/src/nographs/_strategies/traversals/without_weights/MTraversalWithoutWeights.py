@@ -12,7 +12,7 @@ class MStrategy:
         insert(
             f"""\
                 {vertex_id_name}: T_vertex_id = (
-                    maybe_vertex_to_id({vertex_name})  # type: ignore[assignment]
+                    maybe_vertex_to_id({vertex_name})  # type: ignore[assignment, unused-ignore]
                     if maybe_vertex_to_id
                     else {vertex_name}
                 )

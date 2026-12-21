@@ -606,7 +606,7 @@ class TraversalDepthFirstFlex(
                     # Remove vertex from on_trace set
                     if compute_on_trace:
                         r_id: T_vertex_id = (
-                            maybe_vertex_to_id(vertex)  # type: ignore[assignment]
+                            maybe_vertex_to_id(vertex)  # type: ignore[assignment, unused-ignore]
                             if maybe_vertex_to_id
                             else vertex
                         )
@@ -644,7 +644,7 @@ class TraversalDepthFirstFlex(
                     labels = to_visit_labels_pop()
                     # print(">>>", vertex, labels)
                 v_id: T_vertex_id = (
-                    maybe_vertex_to_id(vertex)  # type: ignore[assignment]
+                    maybe_vertex_to_id(vertex)  # type: ignore[assignment, unused-ignore]
                     if maybe_vertex_to_id
                     else vertex
                 )
@@ -792,7 +792,7 @@ class TraversalDepthFirstFlex(
                             ):
                                 parent = trace[-1]
                                 p_id: T_vertex_id = (
-                                    maybe_vertex_to_id(parent)  # type: ignore[assignment]
+                                    maybe_vertex_to_id(parent)  # type: ignore[assignment, unused-ignore]
                                     if maybe_vertex_to_id
                                     else parent
                                 )
@@ -871,7 +871,7 @@ class TraversalDepthFirstFlex(
                     else:
                         # We are visiting a start vertex. Store empty path for it.
                         vs_id: T_vertex_id = (
-                            maybe_vertex_to_id(start_vertex)  # type: ignore[assignment]
+                            maybe_vertex_to_id(start_vertex)  # type: ignore[assignment, unused-ignore]
                             if maybe_vertex_to_id
                             else start_vertex
                         )
@@ -1050,7 +1050,7 @@ class TraversalDepthFirstFlex(
                 # If the start vertex is not already visited, store empty path
                 # for it
                 sv_id: T_vertex_id = (
-                    maybe_vertex_to_id(start_vertex)  # type: ignore[assignment]
+                    maybe_vertex_to_id(start_vertex)  # type: ignore[assignment, unused-ignore]
                     if maybe_vertex_to_id
                     else start_vertex
                 )
@@ -1093,7 +1093,7 @@ class TraversalDepthFirstFlex(
                     # Ignore vertex if already visited, and
                     # else include its ID in visited set.
                     v_id: T_vertex_id = (
-                        maybe_vertex_to_id(vertex)  # type: ignore[assignment]
+                        maybe_vertex_to_id(vertex)  # type: ignore[assignment, unused-ignore]
                         if maybe_vertex_to_id
                         else vertex
                     )
@@ -1172,7 +1172,7 @@ class TraversalDepthFirstFlex(
 
                     if not is_tree or build_paths:
                         n_id: T_vertex_id = (
-                            maybe_vertex_to_id(neighbor)  # type: ignore[assignment]
+                            maybe_vertex_to_id(neighbor)  # type: ignore[assignment, unused-ignore]
                             if maybe_vertex_to_id
                             else neighbor
                         )

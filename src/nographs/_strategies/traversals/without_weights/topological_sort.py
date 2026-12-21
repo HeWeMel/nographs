@@ -301,7 +301,7 @@ class TraversalTopologicalSortFlex(
                 neighbor = edge_or_vertex[0] if edges_with_data else edge_or_vertex
 
                 n_id: T_vertex_id = (
-                    maybe_vertex_to_id(neighbor)  # type: ignore[assignment]
+                    maybe_vertex_to_id(neighbor)  # type: ignore[assignment, unused-ignore]
                     if maybe_vertex_to_id
                     else neighbor
                 )
@@ -452,7 +452,7 @@ class TraversalTopologicalSortFlex(
         while to_enter_or_leave:
             vertex = to_enter_or_leave[-1]  # visit/report last added vertex first
             v_id: T_vertex_id = (
-                maybe_vertex_to_id(vertex)  # type: ignore[assignment]
+                maybe_vertex_to_id(vertex)  # type: ignore[assignment, unused-ignore]
                 if maybe_vertex_to_id
                 else vertex
             )
@@ -546,7 +546,7 @@ class TraversalTopologicalSortFlex(
                 neighbor = edge_or_vertex[0] if edges_with_data else edge_or_vertex
 
                 n_id2: T_vertex_id = (
-                    maybe_vertex_to_id(neighbor)  # type: ignore[assignment]
+                    maybe_vertex_to_id(neighbor)  # type: ignore[assignment, unused-ignore]
                     if maybe_vertex_to_id
                     else neighbor
                 )
@@ -653,7 +653,7 @@ class TraversalTopologicalSortFlex(
         trace = list()
         for vertex in to_visit:
             v_id2: T_vertex_id = (
-                maybe_vertex_to_id(vertex)  # type: ignore[assignment]
+                maybe_vertex_to_id(vertex)  # type: ignore[assignment, unused-ignore]
                 if maybe_vertex_to_id
                 else vertex
             )

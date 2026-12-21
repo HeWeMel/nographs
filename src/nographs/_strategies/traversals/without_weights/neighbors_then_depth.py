@@ -326,7 +326,7 @@ class TraversalNeighborsThenDepthFlex(
 
                 if not is_tree or build_paths:
                     n_id: T_vertex_id = (
-                        maybe_vertex_to_id(neighbor)  # type: ignore[assignment]
+                        maybe_vertex_to_id(neighbor)  # type: ignore[assignment, unused-ignore]
                         if maybe_vertex_to_id
                         else neighbor
                     )
