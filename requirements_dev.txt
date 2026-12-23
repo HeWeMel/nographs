@@ -5,10 +5,11 @@ build>=0.7.0
 # -- upload (not under pypy)
 twine>=3.7.1; implementation_name != "pypy"
 
-# -- documentation (RTD req. sphinx<6, then docutils<=0.18.1) --
-docutils==0.20
-sphinx==7.4.7
-sphinx-rtd-theme==3.1.0
+# -- documentation (docutils 0.23.1 fixes vulnerabilities
+#    -> sphinx 9.2.0 and RTD theme 3.1.1. sphinx 9.2.0 -> Python>=3.13) --
+docutils==0.23.1 ; python_version >= "3.13"
+sphinx==9.2.0 ; python_version >= "3.13"
+sphinx-rtd-theme==3.1.1 ; python_version >= "3.13"
 
 # -- source formatting --
 black
