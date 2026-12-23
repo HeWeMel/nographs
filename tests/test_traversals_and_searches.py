@@ -306,16 +306,16 @@ class FixtureFull(Fixture[V, W, L]):
         self.start_bi = (start, goal)
 
         self.next_vertices_bi: tuple[
-            Callable[[T_vertex, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
-            Callable[[T_vertex, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
+            Callable[[V, Strategy[Any, Any, Any]], Iterable[V]],
+            Callable[[V, Strategy[Any, Any, Any]], Iterable[V]],
         ] = adj_funcs_bi_from_list(
             edges, edge_data=False, report_steps=report, vertex_to_key=vertex_to_key
         )
         self.next_vertices = self.next_vertices_bi[0]
 
         self.next_edges_bi: tuple[
-            Callable[[T_vertex, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
-            Callable[[T_vertex, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
+            Callable[[V, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
+            Callable[[V, Strategy[Any, Any, Any]], Iterable[E[V, W, L]]],
         ] = adj_funcs_bi_from_list(
             edges, edge_data=True, report_steps=report, vertex_to_key=vertex_to_key
         )
